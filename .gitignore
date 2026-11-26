@@ -1,0 +1,36 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Capacitor
+www/
+.capacitor/
+ios/App/Pods/
+ios/App/App.xcworkspace/
+ios/App/App.xcodeproj/xcuserdata/
+ios/App/build/
+ios/App/DerivedData/
+
+# Build outputs
+build/
+dist/
+*.ipa
+*.app
+*.xcarchive
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/

@@ -1,0 +1,29 @@
+{
+  "name": "gemios",
+  "version": "1.0.0",
+  "description": "Google Gemini WebView App for iOS 15.8.8 - Unsigned IPA",
+  "main": "index.js",
+  "scripts": {
+    "sync": "npx cap sync ios",
+    "build": "npm run sync",
+    "open:ios": "npx cap open ios"
+  },
+  "keywords": [
+    "gemini",
+    "ios",
+    "webview",
+    "capacitor",
+    "google"
+  ],
+  "author": "ovrhead",
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor/core": "^5.7.4",
+    "@capacitor/ios": "^5.7.4",
+    "@capacitor/status-bar": "^5.0.7",
+    "@capacitor/splash-screen": "^5.0.6"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^5.7.4"
+  }
+}

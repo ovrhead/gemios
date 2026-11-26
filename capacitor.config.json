@@ -1,0 +1,41 @@
+{
+  "appId": "com.gemios.app",
+  "appName": "Gemios",
+  "webDir": "www",
+  "server": {
+    "allowNavigation": [
+      "*.google.com",
+      "*.googleapis.com",
+      "accounts.google.com",
+      "gemini.google.com",
+      "*.gstatic.com",
+      "*.googleusercontent.com"
+    ]
+  },
+  "ios": {
+    "minDeploymentTarget": "15.0",
+    "contentInset": "always",
+    "scrollEnabled": true,
+    "backgroundColor": "#1e1e2e",
+    "scheme": "gemios",
+    "preferredContentMode": "desktop",
+    "allowsLinkPreview": false,
+    "handleApplicationNotifications": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "launchAutoHide": true,
+      "backgroundColor": "#1e1e2e",
+      "androidSplashResourceName": "splash",
+      "androidScaleType": "CENTER_CROP",
+      "showSpinner": false,
+      "splashFullScreen": true,
+      "splashImmersive": true
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#1e1e2e"
+    }
+  }
+}
